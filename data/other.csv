@@ -164,6 +164,7 @@ Belvédère,,,,way
 "Boulevard de la Paix",,,,relation
 "Boulevard des Couettes",,,,relation
 "Boulevard des Pyrénées",,,,way
+"Boulevard du Cami Salié",,,,way
 "Boulevard du Cami-Salié",,,,relation+way
 "Boulevard du Commandant René Mouchotte",,,,way
 "Boulevard du Corps franc Pommiès et du 49e Régiment d'Infanterie",,,,relation
@@ -261,7 +262,9 @@ Parvis,,,,way
 "Passage Pié Moulié",,,,way
 "Passage Trespoey",,,,relation
 "Passage Vignancour",,,,way
+"Passage de la République",,,,way
 "Passage des Alliés",,,,relation
+"Passage des Halles",,,,way
 "Passage du Hédas",,,,way
 "Passerelle Ouest",,,,way
 "Passerelle de la gare",,,,way
@@ -612,7 +615,6 @@ Rocade,,,,way
 "Rue Saint-Michel",,,,way
 "Rue Saint-Saëns",,,,relation
 "Rue Saint-Simon",,,,way
-"Rue Salvador Allende",,,,way
 "Rue Salvador Dali",,,,way
 "Rue Sambre et Meuse",,,,relation+way
 "Rue Samonzet",,,,relation
